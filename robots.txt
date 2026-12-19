@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bdarcade-netplay.github.io/sitemap.xml
