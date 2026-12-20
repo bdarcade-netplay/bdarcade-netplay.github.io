@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "zipUrl": "https://github.com/bdarcade-netplay/bdarcade-netplay.github.io/releases/download/v0.67/bd-arcade-core-pack.zip",
+  "sha256": "ac3dc369a4c2b758bc0ff58a7e06ee404e4fff55ac68b23189a2ca03e64055a5",
+  "size": 59655091,
+  "files": {
+    "arm64-v8a/libfbneo_libretro.so": "9611e1f8ef1ca97e62e3ec7675890f960763b5f2ccc7f358bc8e0744adbddadc",
+    "armeabi-v7a/libfbneo_libretro.so": "036709db48c25720f4cdb51c7cf78db81930d21198ce438810fd7bf6cfa62b08",
+    "arm64-v8a/libfbalpha2012_libretro.so": "657036bd812a9179fd6b7af8759303fcca0f023f32b9b7fccc8419b46f967962",
+    "armeabi-v7a/libfbalpha2012_libretro.so": "749e6f6079e03cb26736e7270f2badbcfd9e39d4dfaaa1311a010feeb9a33990",
+    "arm64-v8a/libmame2003plus_libretro.so": "fdad36a6c30c1b31a8bfbc200ee5fc541127ef31e5135bf59fdc410858d4b166",
+    "armeabi-v7a/libmame2003plus_libretro.so": "88fa6bbb98336c028480708ceedeba46551273cd4259d096c36d9a5ce8c560a6"
+  }
+}
